@@ -34,7 +34,6 @@ Es la **representación gráfica** de un algoritmo. Utiliza símbolos geométric
 Es la **representación gráfica** de un algoritmo. Utiliza símbolos geométricos estandarizados (rectángulos, rombos, óvalos) conectados mediante flechas (líneas de flujo) para indicar la secuencia de ejecución. Es ideal para visualizar el camino que siguen los datos y las decisiones lógicas de manera visual.
 
 
-
 Existe una gran variedad de normas y convenciones internacionales (como ISO o ANSI) que definen la forma exacta de cada bloque. Asimismo, diferentes herramientas de software modernos pueden utilizar variantes en su simbología. 
 
 > 📝 **Nota de la Cátedra (El dibujo como herramienta, no como regla):**
@@ -59,6 +58,30 @@ Cuando trabajamos en **Pseudocódigo**, utilizamos una abstracción de alto nive
 * **Cadena (Texto):** Para palabras, frases o textos completos (ej. "Juan Pérez", "Salta, Argentina"). Es una estructura más compleja porque es, en esencia, una "cadena" o sucesión de varios caracteres unidos.
 * **Logico:** Para valores de verdad (Verdadero / Falso), ideales para tomar decisiones en el flujo del programa.
 
+### Ejemplo de tipos de datos usados en Pseudocódigo
+```pascal
+Algoritmo tiposDeDatos
+	Definir edad Como Entero
+	Definir precio Como Real
+	Definir nroPi Como Real
+	Definir letra Como Caracter
+    Definir nombre Como Cadena
+	Definir lluvia Como Logico
+	edad <- 30
+	precio <- 2879.99
+	Escribir 'nroPi: ', nroPi
+	letra <- 'G'
+	nombre <- 'Gerardo'
+	lluvia <- true
+	nroPi <- 3.14159265359
+	Escribir 'edad: ',edad
+	Escribir 'precio: $',precio
+	Escribir 'letra: ',letra
+	Escribir 'nombre: ',nombre
+	Escribir 'Lluvia: ',lluvia
+FinAlgoritmo
+```
+
 > **Nota de la Cátedra (Diseñar vs. Traducir):**
 > Los tipos de datos listados arriba (`Entero`, `Real`, `Cadena`, etc.) pertenecen al mundo del **Pseudocódigo**. Su único objetivo es ayudarnos a modelar la lógica del problema usando conceptos humanos y abstractos. 
 > 
@@ -81,13 +104,33 @@ Por ejemplo, aquel tipo de dato que en nuestro pseudocódigo llamamos **`Real`**
 > 
 > Aunque al principio esta rigidez pueda parecer un obstáculo o nos genere errores de compilación, es en realidad nuestra mayor red de seguridad: el lenguaje nos obliga a ser ordenados y consistentes con la memoria, evitando que cometamos errores graves que destruirían el programa en el futuro. En el software profesional, la claridad y la seguridad de los datos están primero.
 
+### Ejemplo de tipos de datos usados en el lenguaje C++
+```c++
+#include<iostream>
+using namespace std;
+
+int main(){
+    int edad = 30;
+    float precio = 2879.99;
+    char letra = 'G'; 
+    string nombre = "Gerardo";
+    bool lluvia = true;
+    double pi = 3.14159265359;
+    
+    cout<<"Edad: "<<edad<<endl;
+    cout<<"Precio: $"<<precio<<endl;
+    cout<<"Nro. Pi: "<<pi<<endl;
+    cout<<"Letra: "<<letra<<endl;
+    cout<<"Nombre: "<<nombre<<endl;
+    cout<<"Llueve: "<<lluvia<<endl;
+    return 0;
+}
+```
+
 > 📝 **Nota Importante de la Cátedra (El Bosque vs. El Árbol):**
 > En esta etapa de su formación, es natural sentir curiosidad o confusión ante la variedad de tipos de datos técnicos como `float` o `double`. Sin embargo, es fundamental comprender que **el valor de un programador no radica en la memorización de la precisión exacta de un tipo de dato, sino en su capacidad para razonar y modelar una solución lógica.**
 > 
 > Una elección técnica menor entre un flotante o un doble es un detalle de implementación secundario. El verdadero núcleo del desarrollo de software es entender el flujo de la información, estructurar un algoritmo eficiente y resolver el problema planteado. Enfóquense en construir la lógica; la sintaxis y los tipos nativos del lenguaje se adoptarán de manera natural con la práctica.
-
----
-
 
 ---
 
@@ -96,3 +139,5 @@ Por ejemplo, aquel tipo de dato que en nuestro pseudocódigo llamamos **`Real`**
 La mejor forma de aprender a programar es resolviendo problemas y entrenando la lógica. A continuación, se encuentra el acceso a la primera guía práctica de la materia:
 
 * 👉 **[Acceder a la Actividad 01](./Actividad01/README.md)**: En este apartado encontrarán los primeros ejercicios para ejercitar el pensamiento algorítmico, identificar Entradas/Procesos/Salidas y diseñar sus primeros pseudocódigos y diagramas de flujo.
+
+* 👉 **[Acceder a la Actividad 02](./Actividad02/README.md)**: Ejercicios condicionales anidados.
